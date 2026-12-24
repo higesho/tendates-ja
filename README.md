@@ -5,6 +5,7 @@ Steam で販売されている版に対応しています。
 前作「Five Dates」の日本語化パッチは [fivedates-ja](https://github.com/higesho/fivedates-ja) にあります。
 開発元・販売元とは関係ありません。
 
+- シリーズの作品一覧: https://higesho.github.io/fivedates-series-ja/
 - サイト（作品の紹介・入れ方）: https://higesho.github.io/tendates-ja/
 - ダウンロード: [リリース](https://github.com/higesho/tendates-ja/releases)
 
